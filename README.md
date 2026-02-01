@@ -1,4 +1,3 @@
-# FMCG-Sales-Lakehouse-Pipeline
 # FMCG Sales Lakehouse Data Pipeline
 
 ## Project Overview
